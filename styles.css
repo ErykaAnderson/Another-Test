@@ -118,10 +118,6 @@ footer {
 	border: 3px solid rgb(245, 241, 232);
 }
 
-#Reviews {
-	margin = auto;
-}
-
 aside {
 	border-top: solid 3px;
 }
@@ -178,7 +174,6 @@ tr:nth-child(odd) {
 
 h2 {
 	color: rgb(168, 181, 160);
-	margin: center;
 }
 
 p {

@@ -82,9 +82,9 @@ nav ul li a:hover {
 }
 
 figure{
-    padding-top: 375px;
     text-align: center;
 }
+
 
 figcaption {
     font-style: italic;
@@ -118,6 +118,24 @@ footer {
 	border: 3px solid rgb(245, 241, 232);
 }
 
+#Reviews {
+	margin = auto;
+}
+
+aside {
+	border-top: solid 3px;
+}
+
+aside h2 {
+	font-family: 'Bodoni Moda', serif;
+    font-size: 1.2em;
+}
+
+aside p {
+    font-style: italic;
+    font-size: 0.9em;
+	text-align: center;
+}
 
 /* navigation for footer */
 footer a:link {
@@ -160,6 +178,7 @@ tr:nth-child(odd) {
 
 h2 {
 	color: rgb(168, 181, 160);
+	margin: center;
 }
 
 p {
